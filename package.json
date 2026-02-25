@@ -17,6 +17,13 @@
         "command": "smartsemicolon.helloWorld",
         "title": "Hello World"
       }
+    ],
+    "keybindings": [
+        {
+            "command": "smartSemicolon.enter",
+            "key": "enter",
+            "when": "editorTextFocus && editorLangId == 'c' && !suggestWidgetVisible"
+        }
     ]
   },
   "scripts": {
