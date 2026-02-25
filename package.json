@@ -14,16 +14,16 @@
   "contributes": {
     "commands": [
       {
-        "command": "smartsemicolon.helloWorld",
-        "title": "Hello World"
+        "command": "smartSemicolon.enter",
+        "title": "Smart Semicolon Enter"
       }
     ],
     "keybindings": [
-        {
-            "command": "smartSemicolon.enter",
-            "key": "enter",
-            "when": "editorTextFocus && editorLangId == 'c' && !suggestWidgetVisible"
-        }
+      {
+        "command": "smartSemicolon.enter",
+        "key": "enter",
+        "when": "editorTextFocus && editorLangId == 'c' && !suggestWidgetVisible"
+      }
     ]
   },
   "scripts": {

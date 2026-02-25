@@ -6,7 +6,7 @@
 		{
             "label": "watch",
             "dependsOn": [
-                "npm: watch:tsc",
+                // "npm: watch:tsc",
                 "npm: watch:esbuild"
             ],
             "presentation": {
@@ -21,7 +21,7 @@
             "type": "npm",
             "script": "watch:esbuild",
             "group": "build",
-            "problemMatcher": "$esbuild-watch",
+            "problemMatcher": "$tsc-watch",
             "isBackground": true,
             "label": "npm: watch:esbuild",
             "presentation": {
